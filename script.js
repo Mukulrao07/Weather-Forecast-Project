@@ -1,3 +1,5 @@
+// Setup: API key and base structure
+
 const apiKey = "76d5ba53afdfa318d34d41a0679dea43";
 let isCelsius = true;
 
