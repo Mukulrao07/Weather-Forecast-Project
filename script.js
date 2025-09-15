@@ -123,7 +123,7 @@ async function getForecast(lat, lon) {
   }
 }
 
-// Save recent cities in localStorage
+// Save and render recent searches using localStorage
 function saveRecentCity(city) {
   let cities = JSON.parse(localStorage.getItem("recentCities")) || [];
   if (!cities.includes(city)) {
