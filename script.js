@@ -142,7 +142,7 @@ function renderRecentCities() {
   }
 }
 
-// Toggle °C / °F
+// Function to toggle between Celsius and Fahrenheit
 function toggleTemperatureUnit() {
   isCelsius = !isCelsius;
   toggleUnitBtn.textContent = isCelsius ? "Switch to °F" : "Switch to °C";
