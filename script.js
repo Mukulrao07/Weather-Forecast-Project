@@ -32,7 +32,7 @@ navigator.geolocation.getCurrentPosition(
   () => console.log("Location access denied")
 );
 
-// Fetch weather by city
+// Function to fetch weather by city name
 async function getWeather(city) {
   if (!city) {
     weatherResult.innerHTML = `<p class="text-red-500">⚠ Please enter a city!</p>`;
