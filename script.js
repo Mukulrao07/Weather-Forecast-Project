@@ -69,7 +69,7 @@ async function getWeatherByCoords(lat, lon) {
   }
 }
 
-// Display current weather
+// Function to display current weather on UI
 function displayWeather(data) {
   const temp = isCelsius ? `${data.main.temp}°C` : `${(data.main.temp * 9/5 + 32).toFixed(1)}°F`;
 
