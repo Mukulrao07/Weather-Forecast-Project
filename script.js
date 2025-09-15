@@ -96,7 +96,7 @@ function displayWeather(data) {
   `;
 }
 
-// Fetch 5-day forecast
+// Function to fetch and display 5-day forecast
 async function getForecast(lat, lon) {
   try {
     const url = `https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lon}&appid=${apiKey}&units=metric`;
